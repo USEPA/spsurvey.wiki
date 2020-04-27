@@ -1,4 +1,4 @@
-# Survey Design
+# Site Selection
 Site selection in 2-dimensional space is based on the creation of a hierarchical grid within the unit square.  The steps are:
 * Create unit square.
 * The sample frame, whether points, lines or polygons are transformed to fit in the lower left quadrant (0, 0.5) by (0, 0.5).  
